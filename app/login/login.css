@@ -1,0 +1,92 @@
+.login-container{
+    width:450px;
+    padding: 20px;
+    box-shadow: 0 0 2px rgba(0,0,0,.6);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap:10px;
+    background-color: white;
+    border-radius: 10px;
+}
+.login-container h1{
+    font-size: 30px;
+    font-weight: 500;
+}
+.login-container p{
+    font-size: 15px;
+    font-style: italic;
+}
+.signin-with-text{
+    text-align: center;
+    position: relative;
+    background-color: white;
+    z-index: 2;
+}
+.signin-with-text > div{
+    background-color: white;
+    z-index: 2;
+    padding: 0 10px;
+    display: inline-block;
+}
+.login-container > .signin-with-text::after{
+    content: "";
+    z-index: -1;
+    position: absolute;
+    border:1px solid rgba(0,0,0,.2);
+    left:0;
+    top:10px;
+    right: 0;
+}
+.input-group{
+    display: flex;
+    flex-direction: column;
+}
+.input-group label ,
+.input-group input {
+        flex: 1;
+        margin: 2px 0;
+}
+.input-group input{
+    padding:5px;
+    border: none !important;
+    box-shadow: 0 0 2px rgba(0,0,0,.8);
+}
+.error-label{
+    font-size: 10px;
+    color: red;
+    font-weight: 200;
+}
+.input-group button{
+    margin:10px 0;
+}
+.input-group.button-custom{
+    display: flex;
+    justify-content: center ;
+    align-items: center;
+}
+.input-group.button-custom button{
+    padding: 5px 10px;
+    width: 200px;
+    background-color: transparent;
+    box-shadow: none;
+    transition: transform .4s ease-in-out;
+}
+.input-group.button-custom button:hover{
+    transform: scale(1.1 , 1.1);
+}
+.btn-text{
+    font-weight: 500;
+}
+.btn-icon{
+    vertical-align: middle;
+}
+.btn-icon img{
+    margin-right: 5px;
+    width: 20px;
+    object-fit: contain;
+}
+.signin-btn:disabled{
+    cursor: not-allowed;
+    background-color: rgba(137, 43, 226, 0.386);
+}
